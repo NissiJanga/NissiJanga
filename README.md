@@ -1,29 +1,29 @@
-# Hi, I'm Nissi Janga 
+# Hi, I'm Nissi Janga 👋
 
 ### Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
-B.Tech Computer Science & Engineering graduate building a career in Data Analytics and Business Intelligence.
+B.Tech Computer Science & Engineering graduate building a career in **Data Analytics and Business Intelligence**.
 
-I am developing hands-on skills in SQL, Power BI, Excel, and Python, with a focus on data cleaning, analysis, visualization, and extracting meaningful business insights from data.
+I’m developing hands-on skills through practical projects using SQL, Power BI, Excel, and Python, with a focus on data cleaning, analysis, visualization, and finding useful insights from data.
 
 ---
 
 ## About Me
 
-* B.Tech in Computer Science & Engineering
-* Interested in Data Analytics and Business Intelligence
-* Currently building practical projects with real-world datasets
-* Comfortable working with SQL, Excel, and Power BI
-* Learning Python for data analysis
-* Interested in data visualization and solving business problems using data
+* 🎓 B.Tech in Computer Science & Engineering
+* 📊 Interested in Data Analytics and Business Intelligence
+* 💻 Building practical projects using SQL, Excel, and Power BI
+* 📈 Interested in data visualization and business-focused analysis
+* 🐍 Currently developing my Python skills for data analysis
+* 🚀 Continuously learning and improving my analytics skills
 
 ---
 
 ## Skills
 
-**Data Analytics**
+### Data Analytics
 
-* Data Cleaning
+* Data Cleaning & Preparation
 * Exploratory Data Analysis
 * Data Analysis
 * KPI Analysis
@@ -31,25 +31,25 @@ I am developing hands-on skills in SQL, Power BI, Excel, and Python, with a focu
 * Data Visualization
 * Business Insights
 
-**Tools**
+### Tools & Technologies
 
-* SQL (MySQL)
-* Power BI
-* Microsoft Excel
-* Python
-* Tableau (Basic)
+* **SQL** — MySQL
+* **Power BI** — Power Query, Dashboard Development, DAX
+* **Microsoft Excel** — Pivot Tables, Data Analysis
+* **Python** — Data Analysis
+* **Tableau** — Basic
 
 ---
 
 ## Projects
 
-### Olist E-Commerce Sales & Customer Analytics
+### 🛒 Olist E-Commerce Sales & Customer Analytics
 
 **SQL | Power BI | Excel**
 
 An e-commerce analytics project based on the Brazilian Olist dataset.
 
-I used SQL to analyze sales, orders, customers, products, and order status data, and then presented the analysis through Power BI dashboards.
+I used SQL to analyze sales, orders, customers, products, and order status data, and presented the analysis through interactive Power BI dashboards.
 
 **What I worked on:**
 
@@ -60,24 +60,26 @@ I used SQL to analyze sales, orders, customers, products, and order status data,
 * Monthly sales trends
 * Geographic sales analysis
 
-**Key metrics:**
+**Key Metrics:**
 
-* Total Sales: 13.59M
-* Total Orders: 99,441
-* Items Sold: 112,650
-* Unique Customers: 96,096
-* Repeat Customers: 2,997
-* Average Order Value: 137.75
+| Metric              |  Result |
+| ------------------- | ------: |
+| Total Sales         |  13.59M |
+| Total Orders        |  99,441 |
+| Items Sold          | 112,650 |
+| Unique Customers    |  96,096 |
+| Repeat Customers    |   2,997 |
+| Average Order Value |  137.75 |
 
-[View Project →](https://github.com/NissiJanga/REPOSITORY-NAME)
+**[View Project →](https://github.com/NissiJanga/olist-ecommerce-sales-analytics)**
 
 ---
 
-### HR Employee Attrition Analysis
+### 👥 HR Employee Attrition Analysis
 
-**Excel | Power BI**
+**Microsoft Excel | Power BI**
 
-An HR analytics project focused on understanding employee attrition patterns using a dataset of 1,470 employee records.
+An HR analytics project focused on understanding employee attrition patterns using a dataset of **1,470 employee records**.
 
 I used Excel Pivot Tables for analysis and Power BI to create an interactive dashboard.
 
@@ -90,35 +92,37 @@ I used Excel Pivot Tables for analysis and Power BI to create an interactive das
 * Monthly income and attrition
 * Employee-level HR analysis
 
-The project helped me understand how employee data can be explored and presented to identify areas that may need further investigation.
+The project provides a structured view of employee groups and job areas where attrition patterns can be observed, helping identify areas that may require further HR investigation.
 
-[View Project →](https://github.com/NissiJanga/REPOSITORY-NAME)
+**[View Project →](https://github.com/NissiJanga/HR-Employee-Attrition-Analysis)**
 
 ---
 
-### Digital Payment Fraud Analytics Dashboard
+### 💳 Digital Payment Fraud Analytics Dashboard
 
 **Power BI | Power Query**
 
-A Power BI project based on the synthetic PaySim mobile-money dataset.
-
-The dashboard looks at transaction activity and fraud-related patterns across different transaction types.
+A Power BI project based on the **PaySim synthetic mobile-money dataset**, focused on transaction activity, fraudulent transactions, and risk-related patterns.
 
 **What I worked on:**
 
 * Transaction volume and value
-* Transaction types
-* Fraud transactions
+* Transaction type analysis
+* Fraud transaction analysis
 * Flagged vs actual fraud
 * Transaction trends
 * Sender balance movements
 * High-value fraudulent transactions
 
-The dashboard is divided into three views: **Executive Overview, Transaction Intelligence, and Fraud & Risk Intelligence.**
+The dashboard is organized into three analytical views:
+
+* **Executive Overview**
+* **Transaction Intelligence**
+* **Fraud & Risk Intelligence**
 
 > This project uses simulated data, so the findings are intended for analytical and portfolio purposes rather than real-world fraud reporting.
 
-[View Project →](https://github.com/NissiJanga/REPOSITORY-NAME)
+**[View Project →](https://github.com/NissiJanga/digital-payment-fraud-analytic)**
 
 ---
 
@@ -135,17 +139,20 @@ The dashboard is divided into three views: **Executive Overview, Transaction Int
 
 ## Career Goal
 
-I’m looking for an entry-level opportunity as a **Data Analyst** where I can work with data, build useful reports and dashboards, and continue developing my analytical skills while contributing to real business problems.
+I’m looking for an **entry-level Data Analyst opportunity** where I can work with data, build useful reports and dashboards, and continue developing my analytical skills while contributing to real business problems.
 
 ---
 
 ## Connect With Me
 
-* LinkedIn: [Add your LinkedIn](www.linkedin.com/in/nissi-janga-7b7697280)
-* Email: [Add your email](mailto:janganissi3@gmail.com)
-* GitHub: [NissiJanga](https://github.com/NissiJanga)
+* 💼 **LinkedIn:** [Nissi Janga](https://www.linkedin.com/in/nissi-janga-7b7697280)
+* 📧 **Email:** [janganissi3@gamil.com](mailto:janganissi3@gamil.com)
+* 🐙 **GitHub:** [NissiJanga](https://github.com/NissiJanga)
 
 ---
 
-Thanks for visiting my profile.
+Thanks for visiting my profile!
+
+I’m continuously learning, building practical projects, and working toward a career in Data Analytics.
+
 
